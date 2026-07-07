@@ -1,0 +1,6 @@
+{
+  "name": "Medical Terms",
+  "description": "An interactive medical terminology exam with 50 high-yield multiple choice questions covering roots, prefixes, suffixes, positional landmarks, and clinical specialties.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
